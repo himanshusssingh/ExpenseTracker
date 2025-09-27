@@ -20,7 +20,7 @@ body {
   padding: 20px;
   background-color: #1e1e1e;
   border-radius: 10px;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  position: relative;
 }
 
 h1,
@@ -32,19 +32,25 @@ h3 {
 
 form {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   margin-bottom: 20px;
 }
 
 input[type="text"],
 input[type="number"] {
-  width: 45%;
+  width: 100%;
   padding: 10px;
   background-color: #333333;
   border: none;
   border-radius: 5px;
   color: #fff;
   outline: none;
+  margin: 3px;
+}
+
+form button {
+  width: 100%;
   margin: 3px;
 }
 
@@ -83,4 +89,42 @@ button:hover {
 
 .hidden {
   display: none;
+}
+
+
+/* Add border animation */
+
+@property --angle{
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+.container::after, .container::before{
+    content: '';
+    border-radius: 15px;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 50%;
+    left: 50%;
+    background-image: conic-gradient(from var(--angle),#ff4545,#00ff99,#006aff,#ff0095,#ff4545);
+    z-index: -1;
+    translate: -50% -50%;
+    padding: 3px;
+    animation: 3s spin linear infinite;
+    
+}
+.container::before{
+    filter:blur(1.5rem);
+    opacity: 0.6;
+}
+@keyframes spin{
+    from{
+        --angle: 0deg;
+    
+    }
+    to{
+        --angle: 360deg;
+    }
 }
