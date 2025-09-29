@@ -21,10 +21,15 @@ This project helped me strengthen my understanding of **DOM manipulation** and h
 
 ---
 
+## Checkout Link
+(https://himanshusssingh.github.io/ExpenseTracker/)
+
+---
+
 ## 📂 Installation & Usage
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/expense-tracker.git
+   git clone https://github.com/himanshusssingh/ExpenseTracker
 2. Open index.html in your browser.
 
   - That’s it! 🎉
