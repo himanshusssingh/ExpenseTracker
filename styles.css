@@ -23,6 +23,12 @@ body {
   position: relative;
 }
 
+@media (max-width:500px){
+  .container {
+    width: 80%;
+  }
+}
+
 h1,
 h2,
 h3 {
